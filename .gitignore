@@ -2,3 +2,8 @@
 .DS_Store
 *.wav
 PLAN-private.md
+
+# API keys: never commit
+stock-keys.env
+*.env
+.env*

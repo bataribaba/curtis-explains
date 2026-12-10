@@ -42,6 +42,13 @@ These add to the `roblox-story-videos` skill. Where the two disagree on pacing, 
 - Ending on the same line the video opens with makes people rewatch (the loop).
 - A running counter on screen gives the eye something to track and helps watch time. Place it where it never covers other text.
 
+## Sound
+
+- Every video has a music bed: about 40% under the narrator while they talk, back up in the gaps, faded out over the last 2 s. The render kit's `compose.py` does this automatically; set `"music"` in plan.json and put the track in `source/music/`.
+- Licensed tracks only (for example CC BY with the credit in the caption). Never Kluey's "In this town" track or audio ripped from a reference video.
+- Meme sound effects go between lines, never over speech or a fact.
+- Narration about -14 LUFS overall.
+
 ## Export and posting
 
 - 1080×1920, 30 fps, H.264 MP4. Not HEVC, not .mov, not 24 fps: some phones and apps handle those badly.
@@ -58,5 +65,6 @@ These add to the `roblox-story-videos` skill. Where the two disagree on pacing, 
 - [ ] No reveal spoiled early
 - [ ] Nothing overlaps a caption, counter or label; bottom 20% clear
 - [ ] Close-ups only on punchlines and key moments
+- [ ] Music bed under the whole video, dipping under the voice, licensed
 - [ ] Watched once with sound on a phone
 - [ ] 1080×1920, 30 fps, H.264 MP4

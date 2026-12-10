@@ -8,3 +8,7 @@ Faceless short-form brand (Instagram/TikTok): a Roblox-style character, Curtis, 
 - Inspiration videos and private notes are in the private companion repo `bataribaba/curtis-explains-private`.
 
 Next step: rewrite script 01 to match the inspiration videos (see the private repo README), then build the animation pipeline.
+
+## Skills and video-making notes
+
+The skills, render kit and notes on making high-quality Roblox story videos are in the private repo `bataribaba/curtis-explains-private`, folder `context/`. Start at `context/START-HERE.md`.
